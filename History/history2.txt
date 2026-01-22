@@ -1,0 +1,27 @@
+  495   cd LinuxExam/
+  496  docker build -t temp-convertor .
+  497  docker run --rm -it temp-convertor
+  498  docker run --rm -it temp-convertor
+  499  python convertor.py
+  500  python convertor.py
+  501  docker images
+  502  docker run --rm -it --name conv1 temp-convertor
+  503  docker ps
+  504  docker ps -a
+  505  docker run -it --name conv1 temp-convertor
+  506  docker run --rm -it --name conv1 temp-convertor
+  507  docker ps -a
+  508  mkdir History
+  509  history > history2/History
+  510  cd History/
+  511  history > history2/History
+  512  history > history2.txt/History
+  513  touch history2.txt
+  514  history > history2.txt/History
+  515  cd ..
+  516  history > history2.txt/History
+  517  history > history2.txt/History
+  518  cd History/
+  519  history > history2.txt/History
+  520  ls
+  521  history > history2.txt
